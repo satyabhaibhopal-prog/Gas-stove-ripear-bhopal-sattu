@@ -1,4 +1,9 @@
+User-ag
 User-agent: *
 Allow: /
 
-Sitemap: https://www.example.com/sitemap.xml
+User-agent: OAI-SearchBot
+Allow: /
+
+Sitemap: https://satyabhaibhopal-prog.github.io/Gas-stove-ripear-bhopal-sattu/sitemap.xml
+
